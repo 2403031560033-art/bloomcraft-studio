@@ -68,7 +68,7 @@ function ShopContent() {
             The BloomCraft Collection
           </h1>
           <p className="text-sm text-[#6F6670] mt-1">
-            Handmade crochet bouquets, floral accessories, pots & seasonal wall hangings.
+            Handmade pipe cleaner bouquets, floral accessories, pots & seasonal wall hangings.
           </p>
         </div>
 

@@ -17,8 +17,8 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "BloomCraft Studio | Handcrafted Blooms & Thoughtful Gifts",
-  description: "Handmade bouquets, crochet flower pots, keychains, floral torans, and personalised gifts crafted with love in Jhansi, India.",
-  keywords: ["handmade gifts", "crochet flowers", "flower bouquets", "toran", "crochet keychains", "personalized gifts", "Jhansi"],
+  description: "Handmade bouquets, pipe cleaner flower pots, keychains, floral torans, and personalised gifts crafted with love in Jhansi, India.",
+  keywords: ["handmade gifts", "pipe cleaner flowers", "flower bouquets", "toran", "pipe cleaner keychains", "personalized gifts", "Jhansi"],
 };
 
 export default function RootLayout({

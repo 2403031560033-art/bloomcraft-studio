@@ -21,7 +21,7 @@ export default function ReturnsPage() {
           <section className="space-y-2">
             <h2 className="font-serif font-bold text-base text-[#43243F]">1. Handmade & Bespoke Nature</h2>
             <p>
-              Every BloomCraft Studio piece is hand-knitted and assembled by hand. Minor natural variations in stitch tightness, yarn dye lot, or flower orientation are intrinsic to artisanal craftsmanship and celebrate its authenticity.
+              Every BloomCraft Studio piece is handcrafted and assembled by hand. Minor natural variations in petal shape, colour shade, or flower orientation are intrinsic to artisanal craftsmanship and celebrate its authenticity.
             </p>
           </section>
 

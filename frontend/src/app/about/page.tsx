@@ -21,7 +21,7 @@ export default function AboutPage() {
             The BloomCraft Story
           </h1>
           <p className="text-sm sm:text-base text-[#6F6670] leading-relaxed">
-            From handcrafted crochet petals knitted on quiet afternoons in Jhansi to heartfelt gifts cherished across India.
+            From handcrafted pipe cleaner petals shaped on quiet afternoons in Jhansi to heartfelt gifts cherished across India.
           </p>
         </div>
 
@@ -33,7 +33,7 @@ export default function AboutPage() {
           >
             <Image
               src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=800&q=80"
-              alt="Handmade crochet flowers in Jhansi"
+              alt="Handmade pipe cleaner flowers in Jhansi"
               fill
               className="object-cover"
             />
@@ -48,7 +48,7 @@ export default function AboutPage() {
               Flowers that never wither, moments that last forever.
             </h2>
             <p>
-              Fresh bouquets are breathtaking, but their beauty fades within days. At BloomCraft Studio, each flower stem is patiently crafted with premium yarn, sturdy floral wire, and delicate hands so your sentiment remains evergreen.
+              Fresh bouquets are breathtaking, but their beauty fades within days. At BloomCraft Studio, each flower stem is patiently crafted with premium pipe cleaners, sturdy floral wire, and delicate hands so your sentiment remains evergreen.
             </p>
             <p>
               What started as bespoke commissions shared via Instagram DM (<strong>@bloomcraftstudio_</strong>) has now blossomed into a curated platform for handmade art lovers across the country.

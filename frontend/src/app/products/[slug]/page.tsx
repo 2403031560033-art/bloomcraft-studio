@@ -219,7 +219,7 @@ export default function ProductDetailPage({
                 <p className="text-[#6F6670] mt-0.5">
                   {product.fulfilmentType === "READY_STOCK"
                     ? "Dispatched within 24 hours via reliable pan-India courier."
-                    : "Lovingly hand-knitted upon order confirmation before safe dispatch."}
+                    : "Lovingly handcrafted upon order confirmation before safe dispatch."}
                 </p>
               </div>
             </div>

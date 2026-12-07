@@ -48,7 +48,7 @@ function OrdersContent() {
     city: "Jhansi",
     state: "Uttar Pradesh",
     postalCode: "",
-    itemTitle: "Handmade Crochet Bouquet",
+    itemTitle: "Handmade Pipe Cleaner Bouquet",
     itemPrice: "799",
     itemQuantity: 1,
     paymentStatus: "PAID",

@@ -25,7 +25,7 @@ export default function Hero() {
             </h1>
 
             <p className="text-[#6F6670] text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed font-sans">
-              Handcrafted blooms, crochet treasures, and personalised keepsakes crafted one petal at a time to celebrate life&apos;s special moments.
+              Handcrafted blooms, pipe cleaner treasures, and personalised keepsakes crafted one petal at a time to celebrate life&apos;s special moments.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
@@ -49,7 +49,7 @@ export default function Hero() {
             {/* Quick credibility line */}
             <div className="pt-4 flex items-center justify-center lg:justify-start gap-6 text-xs text-[#6F6670]">
               <span className="flex items-center gap-1.5">
-                <span className="text-[#28734D]">✓</span> 100% Hand-knitted & crafted
+                <span className="text-[#28734D]">✓</span> 100% Handcrafted with Love
               </span>
               <span className="flex items-center gap-1.5">
                 <span className="text-[#28734D]">✓</span> Custom Color Themes
@@ -68,7 +68,7 @@ export default function Hero() {
             >
               <Image
                 src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=800&q=80"
-                alt="Handcrafted crochet floral bouquet"
+                alt="Handcrafted pipe cleaner floral bouquet"
                 fill
                 priority
                 className="object-cover group-hover:scale-105 transition-transform duration-700"

@@ -227,7 +227,7 @@ export default function Header() {
           <form onSubmit={handleSearch} className="max-w-xl mx-auto flex items-center gap-2">
             <input
               type="text"
-              placeholder="Search handcrafted crochet bouquets, pots, keychains..."
+              placeholder="Search handcrafted pipe cleaner bouquets, pots, keychains..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               className="flex-1 px-4 py-2 text-sm bg-white border border-[#E5DDE2] rounded-full focus:outline-none focus:border-[#A64D78]"

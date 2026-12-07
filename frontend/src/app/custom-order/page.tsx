@@ -163,7 +163,7 @@ export default function CustomOrderPage() {
             Create a Custom Gift
           </h1>
           <p className="text-sm text-[#6F6670] leading-relaxed">
-            Dreaming of a special crochet bouquet combination, custom wedding toran, or a personalized flower pot? Share your vision with Soni at BloomCraft Studio.
+            Dreaming of a special pipe cleaner bouquet combination, custom wedding toran, or a personalized flower pot? Share your vision with Soni at BloomCraft Studio.
           </p>
         </div>
 
@@ -391,7 +391,7 @@ export default function CustomOrderPage() {
                 <textarea
                   required
                   rows={4}
-                  placeholder="e.g. I want a 7-flower crochet bouquet with 3 sunflowers, 2 white daisies, and 2 lavender stems wrapped in kraft paper with a pink satin ribbon and a tag saying 'To the best Sister'..."
+                  placeholder="e.g. I want a 7-flower pipe cleaner bouquet with 3 sunflowers, 2 white daisies, and 2 lavender stems wrapped in kraft paper with a pink satin ribbon and a tag saying 'To the best Sister'..."
                   value={formData.description}
                   onChange={(e) => setFormData({ ...formData, description: e.target.value })}
                   className="w-full text-xs p-3 bg-[#FFFBF8] border border-[#E5DDE2] rounded-xl focus:outline-none focus:border-[#A64D78]"

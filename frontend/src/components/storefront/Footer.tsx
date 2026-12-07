@@ -17,7 +17,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-xs text-[#F6E4EC]/80 leading-relaxed font-sans">
-              Handcrafted crochet bouquets, vibrant festive torans, and personalised gifts crafted with patience and love in Jhansi, Uttar Pradesh.
+              Handcrafted pipe cleaner bouquets, vibrant festive torans, and personalised gifts crafted with patience and love in Jhansi, Uttar Pradesh.
             </p>
             <div className="flex items-center gap-2 text-xs text-[#F6E4EC]/70">
               <MapPin className="w-3.5 h-3.5 text-[#A64D78]" />
@@ -38,7 +38,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/shop?category=bouquets" className="hover:text-white transition">
-                  Crochet Bouquets
+                  Pipe Cleaner Bouquets
                 </Link>
               </li>
               <li>

@@ -20,7 +20,7 @@ const BESTSELLERS = [
   },
   {
     id: "prod-sunflower-pot",
-    name: "Sunflower Crochet Pot",
+    name: "Sunflower Pipe Cleaner Pot",
     slug: "sunflower-crochet-pot",
     pricePaise: 49900,
     priceDisplay: "₹499",
@@ -31,7 +31,7 @@ const BESTSELLERS = [
   },
   {
     id: "prod-crochet-keychain",
-    name: "Crochet Flower Keychain",
+    name: "Pipe Cleaner Flower Keychain",
     slug: "crochet-flower-keychain",
     pricePaise: 24900,
     priceDisplay: "₹249",

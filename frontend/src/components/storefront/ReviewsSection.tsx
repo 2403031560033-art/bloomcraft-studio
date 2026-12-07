@@ -6,7 +6,7 @@ const REVIEWS = [
   {
     name: "Aditi S.",
     location: "Verified Patron (Placeholder)",
-    text: "“Absolutely beautiful and so neatly handmade! The crochet bouquet was beyond my expectations. 🌸”",
+    text: "“Absolutely beautiful and so neatly handmade! The pipe cleaner bouquet was beyond my expectations. 🌸”",
     avatar: "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=150&q=80",
     rating: 5,
   },

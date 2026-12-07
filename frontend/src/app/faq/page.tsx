@@ -9,8 +9,8 @@ const FAQS = [
     a: "Ready-stock products ship within 24 hours and usually arrive within 3-5 business days across India. Made-to-order creations require 2 to 4 days of handcrafting before dispatch.",
   },
   {
-    q: "How do I take care of crochet flower bouquets and pots?",
-    a: "Crochet flowers are durable and last for years! Keep them away from high moisture and direct prolonged rain. If dust settles over time, gently brush them with a clean makeup brush or use a cool hairdryer setting.",
+    q: "How do I take care of pipe cleaner flower bouquets and pots?",
+    a: "Pipe cleaner flowers are durable and last for years! Keep them away from high moisture and direct prolonged rain. If dust settles over time, gently brush them with a clean makeup brush or use a cool hairdryer setting.",
   },
   {
     q: "Can I customize the flower colors or bouquet size?",

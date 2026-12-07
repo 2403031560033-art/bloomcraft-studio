@@ -127,7 +127,7 @@ export default function AccountDashboardPage() {
                 <span className="text-5xl">🛍️</span>
                 <h3 className="font-serif text-xl font-bold text-[#43243F]">No Orders Placed Yet</h3>
                 <p className="text-xs text-[#6F6670] max-w-sm mx-auto">
-                  Explore our handcrafted bouquets, crochet pots, and keychains to begin your gift journey!
+                  Explore our handcrafted bouquets, pipe cleaner pots, and keychains to begin your gift journey!
                 </p>
                 <Link
                   href="/shop"

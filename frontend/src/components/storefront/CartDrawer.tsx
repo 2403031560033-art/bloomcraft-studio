@@ -48,7 +48,7 @@ export default function CartDrawer() {
                 </div>
                 <h3 className="font-serif text-lg text-[#43243F] font-semibold">Your basket is empty</h3>
                 <p className="text-sm text-[#6F6670] max-w-xs mx-auto">
-                  Handcrafted crochet bouquets, pots and personalized gifts are waiting for you!
+                  Handcrafted pipe cleaner bouquets, pots and personalized gifts are waiting for you!
                 </p>
                 <button
                   onClick={() => setIsCartOpen(false)}

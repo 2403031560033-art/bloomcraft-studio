@@ -32,7 +32,7 @@ export default function ShippingPage() {
             </p>
             <ul className="list-disc pl-5 space-y-1 text-[#6F6670]">
               <li><strong>Ready-Stock items:</strong> Dispatched within 24 to 48 hours.</li>
-              <li><strong>Made-to-Order items:</strong> Require 2 to 4 working days of hand-knitting and floral assembly before dispatch.</li>
+              <li><strong>Made-to-Order items:</strong> Require 2 to 4 working days of handcrafting and floral assembly before dispatch.</li>
               <li><strong>Custom Bespoke Gifts:</strong> Timeline will be agreed upon mutually during quote approval.</li>
             </ul>
           </section>
